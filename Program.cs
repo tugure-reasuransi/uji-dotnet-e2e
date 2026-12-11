@@ -32,6 +32,10 @@ app.MapGet("/health", () => Results.Json(new { status = "ok" }));
 // ─────────────────────────────────────────────────────
 app.MapGet("/", () => Sapaan());
 
+// Rute tambahan untuk menguji pipeline .NET dari kode manusia.
+app.MapGet("/info", () => Results.Json(new { app = "uji-dotnet-e2e", stack = "dotnet" }));
+
+
 app.Run();
 
 // ─────────────────────────────────────────────────────────────
