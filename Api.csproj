@@ -7,5 +7,7 @@
     <RootNamespace>Api</RootNamespace>
     <!-- Tanpa budaya spesifik: dummy app tidak butuh ICU, image tetap kecil. -->
     <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- Sumber versi aplikasi untuk gerbang versi Autore (scripts/ci-cek-versi.py). -->
+    <Version>1.0.0</Version>
   </PropertyGroup>
 </Project>
